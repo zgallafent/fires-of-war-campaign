@@ -1,0 +1,1 @@
+The Arduenne Range is a mountain range in southern [[Gaelica]].
