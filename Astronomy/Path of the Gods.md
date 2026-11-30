@@ -1,0 +1,1 @@
+The path of the gods is the band of stars in the night sky.
