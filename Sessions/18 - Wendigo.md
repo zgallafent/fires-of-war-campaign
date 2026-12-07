@@ -2,7 +2,7 @@
 startdate: 05•IV•463•NA
 enddate: 05•IV•463•NA
 ---
-Shortly after we [[17 - The Hunger and the Plague|entered]] [[Catuprenna]], in the final moments of twilight, the [[The Hunger#The Wendigo|Wendigo]] confronted us. It let out a cry that struck us with a supernatural fear and then charged. [[Aedric]] was the only one that managed to resist its cry and shot it with an arrow, then the Wendigo threw itself at him. Several flocks of crows took flight in response to the Wendigo's cry and attacked as well.
+Shortly after we [[17 - The Hunger and the Plague|entered]] [[Catuprenna]], in the final moments of twilight, the [[The Hunger#Wendigo|Wendigo]] confronted us. It let out a cry that struck us with a supernatural fear and then charged. [[Aedric]] was the only one that managed to resist its cry and shot it with an arrow, then the Wendigo threw itself at him. Several flocks of crows took flight in response to the Wendigo's cry and attacked as well.
 
 [[Collins de Jarrag Iolaire|Collins]], [[Ghithgod]], and [[Marlamin]] were all driven back behind some trees for cover in fear of the Wendigo. As they fled, Marlamin blessed us and Ghithgod scattered one of the flocks of crows with his axe. Hazelmere was so overcome by the effects of the Wendigo's cry that he was left in a stupor with visions of his father's death in [[Wicksbend]].
 

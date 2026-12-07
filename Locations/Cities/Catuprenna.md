@@ -1,1 +1,1 @@
-Catuprenna is a small town in the [[Midlands]].
+Catuprenna is a small town in the [[Midlands]]. It was ravaged by the [[The Hunger#Wendigo|Wendigo]], which would attack and people in the town. Those that survived attacks became infected with [[The Hunger]] and turned on each other. The only remaining person in town is [[Ajon Billius]].
