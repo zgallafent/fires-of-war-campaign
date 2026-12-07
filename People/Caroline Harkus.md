@@ -11,7 +11,7 @@ tags:
 ---
 Caroline Harkus is a [[Kithenir|Kithenir]] in [[Mystara]]. She is one of the leading members of the kithenir and involved with the efforts to rediscover the [[Izuri Gate System]].
 
-As part of the Kithenir's ongoing quest to rediscover the history of the [[Izure]], Harkus spent many years in the [[Arcaneum]]. She worked as a professor teaching about artifice and technomancy, which she used as a cover while digging for information. Her most notable accomplishment was discovering how messages could be encoded and decoded based on the resonant frequency of magical objects, a technique now used for all secret communications in the [[Anachreon (nation)|Anachreon]] army.
+As part of the Kithenir's ongoing quest to rediscover the history of the [[Izuri]], Harkus spent many years in the [[Arcaneum]]. She worked as a professor teaching about artifice and technomancy, which she used as a cover while digging for information. Her most notable accomplishment was discovering how messages could be encoded and decoded based on the resonant frequency of magical objects, a technique now used for all secret communications in the [[Anachreon (nation)|Anachreon]] army.
 
 Harkus became well acquainted with [[Hazelmere]] while working at the Arcaneum. They first met when Harkus intervened in an argument between Hazelmere and another student.
 
@@ -35,7 +35,7 @@ I first met Professor Harkus in my entry level lessons when I arrived at the Arc
 
 After explaining to me in excruciating detail what was wrong with what I said, she gave me some advice that I'll never forget. "You're passionate about what you believe because you want to do good and kind things. However, you've also conjured up an idea that anyone disagreeing with you is against that goodness and kindness, which makes them the enemy. That attitude only ensures that they be your enemy."
 
-Every few weeks after that, Professor Harkus pulled me into her office to discuss my studies. She had talked to [[Erik Skjoldson|Professor Skjoldson]] about me and was particularly interested in hearing about the [[Izure|Izuri]] artifacts I had been researching. She'd in exchange help me with with understanding more of the technical details of artifacts from my research that were beyond my education. 
+Every few weeks after that, Professor Harkus pulled me into her office to discuss my studies. She had talked to [[Erik Skjoldson|Professor Skjoldson]] about me and was particularly interested in hearing about the [[Izuri|Izuri]] artifacts I had been researching. She'd in exchange help me with with understanding more of the technical details of artifacts from my research that were beyond my education. 
 
 I remember one meeting especially, where we were discussing the research expedition in the Vichon Order. When I explained how the inscription there described a [[Izuri Gate System|key]] that would unlock the secrets of how the Izuri traveled the land so quickly, she seemed very surprised, and began furiously scribbling notes. After I left, I stopped to talk to a classmate in the hall. A few minutes later, she rushed out of her office, writing a name on a letter as she walked away. 
 

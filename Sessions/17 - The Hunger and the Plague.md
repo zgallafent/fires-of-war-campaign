@@ -16,7 +16,7 @@ We finally left the barge on the eighth day, disembarking just downstream of a s
 
 As we reached the first day of our trek inland, we found a shrine to the [[Pelor|Dawnfather]], hundreds of years old. We camped for the night near it, and throughout the night we felt an uneasy, oppressive silence.
 
-We ended the next day near an ancient [[Izure|Izuri]] ruin. It had been defaced as if someone was trying to remove all signs of the [[Izure]], but [[Hazelmere]] still spent some time sketching it. That night, Marlamin heard during his watch a mournful howling on the wind. When Collins woke up to take his turn, he found Marlamin over by the treeline standing in front of some bushes. When Collins approached him, Marlamin startled as if he had been sleep. We all agreed that we'd always have two people awake for each watch to be safe.
+We ended the next day near an ancient [[Izuri|Izuri]] ruin. It had been defaced as if someone was trying to remove all signs of the [[Izuri]], but [[Hazelmere]] still spent some time sketching it. That night, Marlamin heard during his watch a mournful howling on the wind. When Collins woke up to take his turn, he found Marlamin over by the treeline standing in front of some bushes. When Collins approached him, Marlamin startled as if he had been sleep. We all agreed that we'd always have two people awake for each watch to be safe.
 
 The next day started with rain and the smell of smoke on the wind. We eventually came across an old Binding Way, which looked to have been added to a lot recently. A little further on we found an abandoned town. At the center were three giant bonfires that had been used to burn bodies; they looked to have last been tended to a day ago.
 

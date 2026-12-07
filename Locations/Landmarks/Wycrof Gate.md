@@ -1,7 +1,7 @@
 ---
 tags:
   - anachreon
-  - izure
+  - izuri
   - wycrof
 ---
 The Wycrof Gate is an [[Izuri Gate System|Izuri gate]] beneath the hills on the outskirts of [[Wycrof]]. The main entrance to the gate complex collapsed long ago and the [[03 - Ascent to Wycrof|only known entrance]] is hidden beneath a shrine to the Dawnfather (?). We discovered it during the [[01 - Escape from Bridgewater|escape from Bridgewater]]. [[Marlamin]] died while [[02 - Death Beyond the Gate|exploring]] it.

@@ -3,7 +3,7 @@ aliases:
   - Zarrak
 tags:
   - anachreon
-  - izure
+  - izuri
 ---
 Bridgewater, or Zarrak as it's known by the dwarves and Nenalant by the elves, is an Izuri fortress in [[Anachreon (nation)]] territory. A few months ago researchers from the Anachreon moved in to research an Izuri artifact, possibly known as the [[Heavens Gate]]
 

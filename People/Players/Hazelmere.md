@@ -21,7 +21,7 @@ In 438•NA, two years prior to Hazelmere's entry into the Arcaneum, the Anachre
 
 In his first year at the Arcaneum, Hazelmere met [[Caroline Harkus|Professor Harkus]]. She began to take an interest in him in 442•NA, where she began to personally help and tutor him. This lasted until 449•NA, when she suddenly disappeared from the academy.
 
-After the Fiedorek site closed in 447•NA, there were no new discoveries related to the gate they found for several years. When Hazelmere graduated from the Arcaneum in 450•NA, Aetheleron took him on as a research assistant, as well as Ronald a year later. They continued searching throughout the Anachreon for more hints of the ancient Izure empire.
+After the Fiedorek site closed in 447•NA, there were no new discoveries related to the gate they found for several years. When Hazelmere graduated from the Arcaneum in 450•NA, Aetheleron took him on as a research assistant, as well as Ronald a year later. They continued searching throughout the Anachreon for more hints of the ancient Izuri empire.
 
 In 454•NA, they finally discovered a new location in the [[Vichon Order]]. The exposition was authorized for the 07•AL•455•NA. This one was much smaller and only remained open until 13•ME•445•NA, but gave the Anachreon enough confidence in their project to continue funding.
 
