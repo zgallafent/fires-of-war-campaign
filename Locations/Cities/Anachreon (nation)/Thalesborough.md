@@ -1,0 +1,1 @@
+Thalesborough is a city in the [[Thalassian Highlands]] in the [[Anachreon (nation)|Anachreon]].

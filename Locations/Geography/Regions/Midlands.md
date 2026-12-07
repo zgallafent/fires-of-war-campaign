@@ -2,4 +2,6 @@ The Midlands is the flat region of land that makes up the river basin of the [[A
 
 The Midlands generally constant of broad, rolling hills of grass, with occasional big knotty trees like oak, beech, or elm.
 
+It's divided into the Upper and Lower Midlands, with the Lower Midlands being centered around where the [[Lhûne River]] feeds into the Aldan and the Upper Midlands being upstream of that.
+
 Because the Midlands are a highly contested region, there's little law enforcement in the region. This has resulted in it becoming a haven for outlaws.

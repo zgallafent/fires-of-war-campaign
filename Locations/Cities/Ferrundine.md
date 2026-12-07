@@ -1,0 +1,1 @@
+Ferrundine is a city in the [[Midlands]], located at the confluence of the [[Aldan River|Aldan]] and [[Mornewelle River|Mornwelle]] rivers.
