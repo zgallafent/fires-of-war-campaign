@@ -1,0 +1,1 @@
+Lake Thyrnagrad (/'ti:rːnəːgrɑ:d/, Dwarven for "the great stone basin") is a lake in the southwest of [[Anchara]]. Is located within the [[Iron Consortium]]. It's outlet is the [[Mornewelle River]].
